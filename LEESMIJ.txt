@@ -1,0 +1,36 @@
+HET SNUFFELTEAM – websiteprototype
+
+Statische maatwerkwebsite met vijf losse pagina's en één centraal content.json,
+op dezelfde manier als Buiten & Blik. Alle websitebestanden zijn in deze map
+opgenomen, inclusief lokale fonts en afbeeldingen.
+
+GITHUB PAGES + PAGES CMS
+Upload de INHOUD van deze map naar de root van de eigen GitHub-repository,
+inclusief het verborgen .pages.yml. Zet GitHub Pages op de gewenste branch.
+Voeg die repository vervolgens toe aan Pages CMS (pagescms.org); met de
+configuratie in .pages.yml kunnen de teksten, paginanamen, activiteitenteksten,
+foto's, contactgegevens en contactblokken worden gewijzigd. De opmaak is
+afzonderlijk vastgelegd in style.css. Publieke site en CMS zijn niet gekoppeld
+aan een bestaand GitHub-account totdat de eigenaar de repository configureert.
+
+Lokaal bekijken: python -m http.server 8000 en open http://localhost:8000.
+content.json wordt via HTTP geladen.
+
+VOOR DEFINITIEVE PUBLICATIE
+- Teksten laten controleren/aanvullen door Grietje. De informatie is gebaseerd op
+  het aangeleverde Facebookbericht; de aparte uitleg over AAS ontbreekt nog.
+- Vervang de drie gegenereerde sfeerbeelden door echte eigen beelden van
+  Grietje en Scylla. Upload via Pages CMS of zet foto's in images en vul de
+  bijbehorende fotovelden in content.json. Werk ook de fotobeschrijvingen bij.
+- Het aangeleverde logo is verwerkt; vervang dit indien beschikbaar door een scherp origineel.
+  Via Pages CMS zijn het volledige logo en het compacte beeldmerk aanpasbaar.
+- Vul het echte e-mailadres en de Facebook-link in. Het conceptformulier
+  kan een bericht kopiëren; met een ingesteld e-mailadres opent het lokaal
+  e-mailprogramma. Het verzendt zelf geen berichten en bewaart geen gegevens.
+- Zet 'prototype' uit wanneer alle voorbeeldbeelden en voorbeeldinformatie
+  zijn vervangen en het concept is goedgekeurd.
+- Controleer bij publicatie of een privacyverklaring en eventueel andere
+  juridische informatie nodig zijn.
+
+Lettertypen: Cormorant Garamond en Jost (SIL Open Font License); de
+licentieteksten zijn opgenomen in fonts/.

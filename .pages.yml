@@ -1,0 +1,61 @@
+media:
+  input: images
+  output: images
+content:
+  - name: inhoud
+    label: Teksten en foto's
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - {name: naam, label: Bedrijfsnaam, type: string}
+      - {name: merkregel, label: Merkregel, type: string}
+      - {name: logo, label: Volledig logo, type: image}
+      - {name: beeldmerk, label: Compact beeldmerk voor de navigatie, type: image}
+      - {name: email, label: E-mailadres, type: string}
+      - {name: facebook, label: Facebook-pagina (volledige URL), type: string}
+      - {name: prototype, label: Toon prototype- en voorbeeldbeeldmelding, type: boolean}
+      - {name: aanbodKop, label: Kop activiteiten (home), type: string}
+      - {name: aanbodIntro, label: Intro activiteiten (home), type: text}
+      - name: paginas
+        label: Pagina's
+        type: object
+        list: true
+        fields:
+          - {name: slug, type: string, hidden: true}
+          - {name: menu, label: Naam in menu, type: string}
+          - {name: titel, label: Kop, type: text}
+          - {name: intro, label: Introductie, type: text}
+          - {name: sectietitel, label: Kop tekstgedeelte, type: string}
+          - {name: tekst, label: Tekst, type: text}
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: voorbeeldfoto, type: string, hidden: true}
+          - {name: alt, label: Fotobeschrijving, type: string}
+      - name: aanbod
+        label: Activiteiten
+        type: object
+        list: true
+        fields:
+          - {name: id, type: string, hidden: true}
+          - {name: titel, label: Titel, type: string}
+          - {name: kort, label: Korte omschrijving, type: string}
+          - {name: tekst, label: Uitgebreide omschrijving, type: text}
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: voorbeeldfoto, type: string, hidden: true}
+          - {name: alt, label: Fotobeschrijving, type: string}
+      - name: over
+        label: Kennismaking op homepagina
+        type: object
+        fields:
+          - {name: titel, label: Kop, type: string}
+          - {name: tekst, label: Tekst, type: text}
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: voorbeeldfoto, type: string, hidden: true}
+          - {name: alt, label: Fotobeschrijving, type: string}
+      - name: kennismaken
+        label: Contactblok
+        type: object
+        fields:
+          - {name: titel, label: Kop, type: string}
+          - {name: tekst, label: Tekst, type: text}
+          - {name: knop, label: Knoptekst, type: string}

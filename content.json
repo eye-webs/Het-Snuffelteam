@@ -1,0 +1,124 @@
+{
+  "naam": "Het Snuffelteam",
+  "merkregel": "Zet je liefdevol in beweging",
+  "email": "",
+  "facebook": "",
+  "prototype": true,
+  "paginas": [
+    {
+      "slug": "home",
+      "menu": "Home",
+      "titel": "Een beetje rust.\nEen wereld van verschil.",
+      "intro": "Soms zegt een hond meer dan duizend woorden. Met Scylla breng ik rust, plezier en ruimte om te leren. Voor jong en oud.",
+      "foto": "",
+      "voorbeeldfoto": "images/rust.webp",
+      "alt": "Sfeerbeeld van een rustige hond bij een hand",
+      "tekst": "Ik ben Grietje Don. Samen met mijn hond Scylla vorm ik Het Snuffelteam, een gecertificeerd AAS-team. Met onze inzet willen we mensen ondersteunen, op een manier die bij hen past."
+    },
+    {
+      "slug": "over-ons",
+      "menu": "Over ons",
+      "titel": "Even voorstellen: Grietje & Scylla",
+      "intro": "Twee teamgenoten, één gezamenlijke missie: mensen ondersteunen met de bijzondere aanwezigheid van een hond.",
+      "foto": "images/snuffelteam-logo.webp",
+      "voorbeeldfoto": "images/verbinding.webp",
+      "alt": "Logo van Het Snuffelteam: Grietje en Scylla, met de tekst Zet je liefdevol in beweging",
+      "tekst": "Mijn naam is Grietje Don en samen met mijn hond Scylla vorm ik Het Snuffelteam. Wij zijn een gecertificeerd AAS-team. We ondersteunen ouderen, kinderen, scholen en therapeuten op verschillende manieren.\n\nScylla en ik gaan graag samen op zoek naar wat voor iemand fijn is. Soms is dat een rustig moment, soms juist iets samen doen of leren.",
+      "sectietitel": "Mens en hond, samen een team"
+    },
+    {
+      "slug": "aanbod",
+      "menu": "Ons aanbod",
+      "titel": "Wat kunnen wij voor je betekenen?",
+      "intro": "Van een fijn moment samen tot samen leren: we kijken graag welke ondersteuning aansluit bij jouw vraag.",
+      "foto": "",
+      "voorbeeldfoto": "",
+      "alt": "",
+      "tekst": "Het Snuffelteam is er voor ouderen, kinderen, scholen en professionals. Hieronder lees je wat wij samen doen."
+    },
+    {
+      "slug": "werkwijze",
+      "menu": "Onze werkwijze",
+      "titel": "Samen kijken naar wat past",
+      "intro": "De bijzondere verbinding tussen mens en hond staat centraal bij Het Snuffelteam.",
+      "foto": "",
+      "voorbeeldfoto": "images/lezen.webp",
+      "alt": "Sfeerbeeld van een kind dat rustig voorleest aan een hond",
+      "tekst": "Wij zijn een gecertificeerd AAS-team. Met Scylla ondersteun ik verschillende doelgroepen. Voor de één gaat het om ontspanning of leesplezier, voor de ander om het leren omgaan met emoties of om ervaringsgericht leren tijdens een sessie met een therapeut.\n\nHeb je een vraag die niet direct bij ons aanbod lijkt te passen? Neem gerust contact op. Dan kunnen we samen bekijken of we iets voor je kunnen betekenen.",
+      "sectietitel": "Ruimte voor jouw vraag"
+    },
+    {
+      "slug": "contact",
+      "menu": "Contact",
+      "titel": "Laten we kennismaken",
+      "intro": "Heb je een vraag, wil je meer weten over ons aanbod of samen kijken naar de mogelijkheden? Ik hoor graag van je.",
+      "foto": "",
+      "voorbeeldfoto": "",
+      "alt": "",
+      "tekst": "Vertel gerust wat je zoekt. Samen bekijken we of Het Snuffelteam iets voor jou, je kind, je organisatie of je cliënt kan betekenen."
+    }
+  ],
+  "aanbod": [
+    {
+      "id": "ouderen",
+      "titel": "Ouderen",
+      "kort": "Een fijn, ontspannen moment samen.",
+      "tekst": "Samen brengen wij ontspanning bij ouderen, met of zonder dementie. De aanwezigheid van een hond kan een aanleiding zijn om rustig samen te zijn.",
+      "foto": "",
+      "voorbeeldfoto": "images/rust.webp",
+      "alt": "Sfeerbeeld van een oudere hand die een hond aait"
+    },
+    {
+      "id": "leesplezier",
+      "titel": "Leesplezier",
+      "kort": "Weer plezier beleven aan lezen.",
+      "tekst": "Kinderen die lezen lastig vinden ondersteunen we bij het terugvinden van hun leesplezier. Samen lezen met Scylla maakt ruimte voor lezen zonder dat alles meteen perfect hoeft te gaan.",
+      "foto": "",
+      "voorbeeldfoto": "images/lezen.webp",
+      "alt": "Sfeerbeeld van een kind dat een boek leest naast een hond"
+    },
+    {
+      "id": "emoties",
+      "titel": "Omgaan met emoties",
+      "kort": "Leren begrijpen wat je voelt.",
+      "tekst": "Kinderen die moeite hebben met het reguleren van hun emoties kunnen een traject met ons aangaan. Samen kunnen we oefenen om op een andere manier met emoties om te gaan.",
+      "foto": "",
+      "voorbeeldfoto": "images/verbinding.webp",
+      "alt": "Sfeerbeeld van een hond en iemand die rustig contact maken"
+    },
+    {
+      "id": "scholen",
+      "titel": "Voorlichting op scholen",
+      "kort": "Honden leren begrijpen.",
+      "tekst": "Op scholen geef ik voorlichting over hondentaal en over hoe je met een hond om kunt gaan. Zo kunnen kinderen meer leren over wat een hond met zijn gedrag vertelt.",
+      "foto": "",
+      "voorbeeldfoto": "",
+      "alt": ""
+    },
+    {
+      "id": "therapeuten",
+      "titel": "Ondersteuning van therapeuten",
+      "kort": "Samen ervaringsgericht leren.",
+      "tekst": "Therapeuten kunnen Het Snuffelteam inhuren als ondersteuning bij hun sessie met een cliënt, door middel van ervaringsgericht leren met Scylla.",
+      "foto": "",
+      "voorbeeldfoto": "",
+      "alt": ""
+    }
+  ],
+  "kennismaken": {
+    "titel": "Een eerste stap is heel eenvoudig.",
+    "tekst": "Staat er niet tussen wat je zoekt? Vertel ons gerust waar je naar op zoek bent. We denken graag met je mee.",
+    "knop": "Neem contact op"
+  },
+  "over": {
+    "titel": "Wij zijn Grietje & Scylla",
+    "tekst": "Samen zijn we Het Snuffelteam, een gecertificeerd AAS-team. We vinden het fijn om met de aanwezigheid van Scylla iets voor anderen te kunnen betekenen.",
+    "foto": "images/snuffelteam-logo.webp",
+    "voorbeeldfoto": "images/verbinding.webp",
+    "alt": "Logo van Het Snuffelteam: Grietje en Scylla, met de tekst Zet je liefdevol in beweging"
+  },
+  "aanbodKop": "Wat we samen kunnen doen",
+  "aanbodIntro": "Voor jong en oud, voor scholen en voor professionals.",
+  "logo": "images/snuffelteam-logo.webp",
+  "beeldmerk": "images/snuffelteam-beeldmerk.webp"
+}
